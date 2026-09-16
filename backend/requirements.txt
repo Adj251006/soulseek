@@ -1,0 +1,17 @@
+# --- core runtime (always required) ---------------------------------------
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-dotenv==1.0.1
+httpx==0.28.1
+numpy==2.2.1
+
+# --- audio analysis (Phase 4) ---------------------------------------------
+librosa==0.10.2.post1
+soundfile==0.12.1
+scipy==1.15.0
+scikit-learn==1.6.0
+
+# --- optional heavy models (Phases 5-7) -----------------------------------
+# Installed separately so the app stays usable on a small machine:
+#     pip install -r backend/requirements-ml.txt

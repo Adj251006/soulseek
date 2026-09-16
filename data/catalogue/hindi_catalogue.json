@@ -1,0 +1,1497 @@
+[
+  {
+    "title": "Agar Tum Saath Ho",
+    "artist": "Arijit Singh, Alka Yagnik",
+    "album": "Tamasha",
+    "year": 2015,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "sad",
+      "calm"
+    ],
+    "id": "f3191e97f09b",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "album": "Aashiqui 2",
+    "year": 2013,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "sad"
+    ],
+    "id": "73d19827b325",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Raabta",
+    "artist": "Arijit Singh",
+    "album": "Agent Vinod",
+    "year": 2012,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm"
+    ],
+    "id": "4aa593fe5dc3",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Pehla Nasha",
+    "artist": "Udit Narayan, Sadhana Sargam",
+    "album": "Jo Jeeta Wohi Sikandar",
+    "year": 1992,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "happy",
+      "nostalgic"
+    ],
+    "id": "06104974b61e",
+    "era": "1990s",
+    "language": "hi"
+  },
+  {
+    "title": "Tujhe Dekha To",
+    "artist": "Kumar Sanu, Lata Mangeshkar",
+    "album": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "nostalgic",
+      "happy"
+    ],
+    "id": "637d9fc9dda3",
+    "era": "1990s",
+    "language": "hi"
+  },
+  {
+    "title": "Kabira",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "album": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "nostalgic",
+      "calm"
+    ],
+    "id": "0196f4cdaa3b",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Tera Ban Jaunga",
+    "artist": "Akhil Sachdeva, Tulsi Kumar",
+    "album": "Kabir Singh",
+    "year": 2019,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm"
+    ],
+    "id": "aba6977e9259",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Janam Janam",
+    "artist": "Arijit Singh, Antara Mitra",
+    "album": "Dilwale",
+    "year": 2015,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm"
+    ],
+    "id": "57f12ffada3d",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Zara Zara",
+    "artist": "Bombay Jayashri",
+    "album": "Rehnaa Hai Terre Dil Mein",
+    "year": 2001,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm",
+      "nostalgic"
+    ],
+    "id": "e2517d8eed74",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Tum Se Hi",
+    "artist": "Mohit Chauhan",
+    "album": "Jab We Met",
+    "year": 2007,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm"
+    ],
+    "id": "3f67eb12a1d9",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Khuda Jaane",
+    "artist": "KK, Shilpa Rao",
+    "album": "Bachna Ae Haseeno",
+    "year": 2008,
+    "genre": "Romantic",
+    "tags": [
+      "romantic"
+    ],
+    "id": "e95788be5b39",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Pehli Nazar Mein",
+    "artist": "Atif Aslam",
+    "album": "Race",
+    "year": 2008,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm"
+    ],
+    "id": "f9a0b8639655",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Manwa Laage",
+    "artist": "Arijit Singh, Shreya Ghoshal",
+    "album": "Happy New Year",
+    "year": 2014,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm",
+      "happy"
+    ],
+    "id": "c65e289e4f85",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Kesariya",
+    "artist": "Arijit Singh",
+    "album": "Brahmastra",
+    "year": 2022,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "happy"
+    ],
+    "id": "ab15fb548d7a",
+    "era": "2020s",
+    "language": "hi"
+  },
+  {
+    "title": "Apna Bana Le",
+    "artist": "Arijit Singh",
+    "album": "Bhediya",
+    "year": 2022,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm"
+    ],
+    "id": "01f546d723dd",
+    "era": "2020s",
+    "language": "hi"
+  },
+  {
+    "title": "Heeriye",
+    "artist": "Jasleen Royal, Arijit Singh",
+    "album": "Heeriye",
+    "year": 2023,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "calm"
+    ],
+    "id": "cee718ec15b9",
+    "era": "2020s",
+    "language": "hi"
+  },
+  {
+    "title": "Tum Kya Mile",
+    "artist": "Arijit Singh, Shreya Ghoshal",
+    "album": "Rocky Aur Rani Kii Prem Kahaani",
+    "year": 2023,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "happy"
+    ],
+    "id": "c66cae3d461f",
+    "era": "2020s",
+    "language": "hi"
+  },
+  {
+    "title": "Chaleya",
+    "artist": "Arijit Singh, Shilpa Rao",
+    "album": "Jawan",
+    "year": 2023,
+    "genre": "Romantic",
+    "tags": [
+      "romantic",
+      "happy",
+      "dance"
+    ],
+    "id": "f59528034461",
+    "era": "2020s",
+    "language": "hi"
+  },
+  {
+    "title": "Channa Mereya",
+    "artist": "Arijit Singh",
+    "album": "Ae Dil Hai Mushkil",
+    "year": 2016,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "breakup",
+      "lonely"
+    ],
+    "id": "1c552a29adb7",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Kabhi Alvida Naa Kehna",
+    "artist": "Sonu Nigam, Alka Yagnik",
+    "album": "Kabhi Alvida Naa Kehna",
+    "year": 2006,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "breakup"
+    ],
+    "id": "00c40b469e85",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Tujhe Bhula Diya",
+    "artist": "Mohit Chauhan, Shekhar Ravjiani",
+    "album": "Anjaana Anjaani",
+    "year": 2010,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "breakup",
+      "lonely"
+    ],
+    "id": "ce2dd836782d",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Bhula Dena",
+    "artist": "Mustafa Zahid",
+    "album": "Aashiqui 2",
+    "year": 2013,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "breakup",
+      "lonely"
+    ],
+    "id": "8c03d54ccd30",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Phir Le Aya Dil",
+    "artist": "Arijit Singh",
+    "album": "Barfi!",
+    "year": 2012,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "calm",
+      "nostalgic"
+    ],
+    "id": "4b56e004403b",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Judaai",
+    "artist": "Arijit Singh, Rekha Bhardwaj",
+    "album": "Badlapur",
+    "year": 2015,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "breakup"
+    ],
+    "id": "6977633721cb",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Ae Dil Hai Mushkil",
+    "artist": "Arijit Singh",
+    "album": "Ae Dil Hai Mushkil",
+    "year": 2016,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "romantic",
+      "lonely"
+    ],
+    "id": "3d1a0cfaddd9",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Agar Tum Mil Jao",
+    "artist": "Shreya Ghoshal",
+    "album": "Zeher",
+    "year": 2005,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "romantic"
+    ],
+    "id": "e0eb3301bcc9",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Tadap Tadap",
+    "artist": "KK",
+    "album": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "angry",
+      "breakup"
+    ],
+    "id": "ba9a0da2dd36",
+    "era": "1990s",
+    "language": "hi"
+  },
+  {
+    "title": "Woh Lamhe",
+    "artist": "Atif Aslam",
+    "album": "Zeher",
+    "year": 2005,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "nostalgic"
+    ],
+    "id": "79fdc03116f7",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Bheegi Bheegi",
+    "artist": "James",
+    "album": "Gangster",
+    "year": 2006,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "lonely",
+      "calm"
+    ],
+    "id": "71da5a7801ee",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Main Dhoondne Ko Zamaane Mein",
+    "artist": "Arijit Singh",
+    "album": "Heartless",
+    "year": 2014,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "lonely"
+    ],
+    "id": "1adc5e8a8497",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Khamoshiyan",
+    "artist": "Arijit Singh",
+    "album": "Khamoshiyan",
+    "year": 2015,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "romantic",
+      "calm"
+    ],
+    "id": "de1a3eba5265",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "O Maahi",
+    "artist": "Arijit Singh",
+    "album": "Dunki",
+    "year": 2023,
+    "genre": "Sad",
+    "tags": [
+      "sad",
+      "romantic",
+      "calm"
+    ],
+    "id": "f6fba9d2e0e3",
+    "era": "2020s",
+    "language": "hi"
+  },
+  {
+    "title": "Gallan Goodiyaan",
+    "artist": "Shankar Mahadevan, Sukhwinder Singh",
+    "album": "Dil Dhadakne Do",
+    "year": 2015,
+    "genre": "Happy",
+    "tags": [
+      "happy",
+      "party",
+      "dance"
+    ],
+    "id": "2c6080787b34",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Ilahi",
+    "artist": "Arijit Singh",
+    "album": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "genre": "Happy",
+    "tags": [
+      "happy",
+      "motivational",
+      "calm"
+    ],
+    "id": "1ef2525908f2",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Badtameez Dil",
+    "artist": "Benny Dayal, Shefali Alvares",
+    "album": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "genre": "Happy",
+    "tags": [
+      "happy",
+      "party",
+      "dance"
+    ],
+    "id": "3e546e41055a",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Senorita",
+    "artist": "Farhan Akhtar, Hrithik Roshan, Abhay Deol",
+    "album": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "genre": "Happy",
+    "tags": [
+      "happy",
+      "dance"
+    ],
+    "id": "f5f7f721033d",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Dil Dhadakne Do",
+    "artist": "Joi Barua, Shankar Mahadevan",
+    "album": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "genre": "Happy",
+    "tags": [
+      "happy",
+      "motivational"
+    ],
+    "id": "741c3a07efbf",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Ude Dil Befikre",
+    "artist": "Benny Dayal",
+    "album": "Befikre",
+    "year": 2016,
+    "genre": "Happy",
+    "tags": [
+      "happy",
+      "energetic",
+      "dance"
+    ],
+    "id": "fcbfb377f262",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Nashe Si Chadh Gayi",
+    "artist": "Arijit Singh",
+    "album": "Befikre",
+    "year": 2016,
+    "genre": "Happy",
+    "tags": [
+      "happy",
+      "party",
+      "romantic"
+    ],
+    "id": "a9c998f9a898",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Matargashti",
+    "artist": "Mohit Chauhan",
+    "album": "Tamasha",
+    "year": 2015,
+    "genre": "Happy",
+    "tags": [
+      "happy",
+      "energetic"
+    ],
+    "id": "16cf62f635e8",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Kar Gayi Chull",
+    "artist": "Badshah, Neha Kakkar, Fazilpuria",
+    "album": "Kapoor & Sons",
+    "year": 2016,
+    "genre": "Party",
+    "tags": [
+      "party",
+      "dance",
+      "energetic"
+    ],
+    "id": "6ecd4188bf73",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Abhi Toh Party Shuru Hui Hai",
+    "artist": "Badshah, Aastha Gill",
+    "album": "Khoobsurat",
+    "year": 2014,
+    "genre": "Party",
+    "tags": [
+      "party",
+      "dance",
+      "energetic"
+    ],
+    "id": "c541d8d5ad5a",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "London Thumakda",
+    "artist": "Labh Janjua, Sonu Kakkar, Neha Kakkar",
+    "album": "Queen",
+    "year": 2013,
+    "genre": "Party",
+    "tags": [
+      "party",
+      "dance",
+      "happy"
+    ],
+    "id": "61689553384a",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Desi Girl",
+    "artist": "Vishal Dadlani, Sunidhi Chauhan",
+    "album": "Dostana",
+    "year": 2008,
+    "genre": "Party",
+    "tags": [
+      "party",
+      "dance"
+    ],
+    "id": "1af3299bf19d",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Balam Pichkari",
+    "artist": "Vishal Dadlani, Shalmali Kholgade",
+    "album": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "genre": "Party",
+    "tags": [
+      "party",
+      "dance",
+      "happy"
+    ],
+    "id": "7b7a5802c267",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Aankh Marey",
+    "artist": "Neha Kakkar, Mika Singh",
+    "album": "Simmba",
+    "year": 2018,
+    "genre": "Party",
+    "tags": [
+      "party",
+      "dance"
+    ],
+    "id": "14b9cf2ec6e5",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Saturday Saturday",
+    "artist": "Indeep Bakshi, Badshah",
+    "album": "Humpty Sharma Ki Dulhania",
+    "year": 2014,
+    "genre": "Party",
+    "tags": [
+      "party",
+      "dance"
+    ],
+    "id": "4c87bd187bbd",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Malhari",
+    "artist": "Vishal Dadlani",
+    "album": "Bajirao Mastani",
+    "year": 2015,
+    "genre": "Party",
+    "tags": [
+      "energetic",
+      "dance",
+      "party"
+    ],
+    "id": "790890cad742",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Zinda",
+    "artist": "Siddharth Mahadevan",
+    "album": "Bhaag Milkha Bhaag",
+    "year": 2013,
+    "genre": "Motivational",
+    "tags": [
+      "motivational",
+      "energetic"
+    ],
+    "id": "369c9f018fc6",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Sultan",
+    "artist": "Sukhwinder Singh, Shadab Faridi",
+    "album": "Sultan",
+    "year": 2016,
+    "genre": "Motivational",
+    "tags": [
+      "motivational",
+      "energetic"
+    ],
+    "id": "bb18708c6686",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Brothers Anthem",
+    "artist": "Vishal Dadlani",
+    "album": "Brothers",
+    "year": 2015,
+    "genre": "Motivational",
+    "tags": [
+      "motivational",
+      "energetic"
+    ],
+    "id": "f3b7f9ec7df2",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Dhaakad",
+    "artist": "Raftaar",
+    "album": "Dangal",
+    "year": 2016,
+    "genre": "Motivational",
+    "tags": [
+      "motivational",
+      "energetic"
+    ],
+    "id": "705ba0744013",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Kar Har Maidaan Fateh",
+    "artist": "Sukhwinder Singh, Shreya Ghoshal",
+    "album": "Sanju",
+    "year": 2018,
+    "genre": "Motivational",
+    "tags": [
+      "motivational",
+      "energetic"
+    ],
+    "id": "8ec3957ce59e",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Apna Time Aayega",
+    "artist": "Ranveer Singh, DIVINE",
+    "album": "Gully Boy",
+    "year": 2019,
+    "genre": "Motivational",
+    "tags": [
+      "motivational",
+      "energetic",
+      "angry"
+    ],
+    "id": "9a41519bea65",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Bhaag Milkha Bhaag",
+    "artist": "Siddharth Mahadevan, Divya Kumar",
+    "album": "Bhaag Milkha Bhaag",
+    "year": 2013,
+    "genre": "Motivational",
+    "tags": [
+      "motivational",
+      "energetic"
+    ],
+    "id": "51bf1fb478cd",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Give Me Some Sunshine",
+    "artist": "Suraj Jagan, Sharman Joshi",
+    "album": "3 Idiots",
+    "year": 2009,
+    "genre": "Motivational",
+    "tags": [
+      "sad",
+      "motivational",
+      "calm"
+    ],
+    "id": "b4fc51c899f2",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Kun Faya Kun",
+    "artist": "A. R. Rahman, Javed Ali, Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "genre": "Sufi",
+    "tags": [
+      "calm",
+      "devotional",
+      "sufi"
+    ],
+    "id": "e2a306405938",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Iktara",
+    "artist": "Kavita Seth, Amitabh Bhattacharya",
+    "album": "Wake Up Sid",
+    "year": 2009,
+    "genre": "Calm",
+    "tags": [
+      "calm",
+      "happy",
+      "nostalgic"
+    ],
+    "id": "55546d35f44f",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Phir Se Ud Chala",
+    "artist": "Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "genre": "Calm",
+    "tags": [
+      "calm",
+      "motivational",
+      "nostalgic"
+    ],
+    "id": "919814432854",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Tum Ho",
+    "artist": "Mohit Chauhan, Suzanne D'Mello",
+    "album": "Rockstar",
+    "year": 2011,
+    "genre": "Calm",
+    "tags": [
+      "calm",
+      "romantic",
+      "sad"
+    ],
+    "id": "0ec655601734",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Naina",
+    "artist": "Sona Mohapatra",
+    "album": "Khoobsurat",
+    "year": 2014,
+    "genre": "Calm",
+    "tags": [
+      "calm",
+      "romantic"
+    ],
+    "id": "22c695dcd50d",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Luka Chuppi",
+    "artist": "Lata Mangeshkar, A. R. Rahman",
+    "album": "Rang De Basanti",
+    "year": 2006,
+    "genre": "Calm",
+    "tags": [
+      "sad",
+      "calm",
+      "nostalgic"
+    ],
+    "id": "4c7406442ad9",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Tere Bina",
+    "artist": "A. R. Rahman, Chinmayi",
+    "album": "Guru",
+    "year": 2007,
+    "genre": "Sufi",
+    "tags": [
+      "calm",
+      "romantic",
+      "sufi"
+    ],
+    "id": "5fd74e620130",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Ae Zindagi Gale Laga Le",
+    "artist": "Arijit Singh",
+    "album": "Dear Zindagi",
+    "year": 2016,
+    "genre": "Calm",
+    "tags": [
+      "calm",
+      "motivational",
+      "nostalgic"
+    ],
+    "id": "3a657ae3813e",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Lag Ja Gale",
+    "artist": "Lata Mangeshkar",
+    "album": "Woh Kaun Thi",
+    "year": 1964,
+    "genre": "Old Classic",
+    "tags": [
+      "nostalgic",
+      "sad",
+      "romantic",
+      "calm"
+    ],
+    "id": "cb65f36eb587",
+    "era": "1960s",
+    "language": "hi"
+  },
+  {
+    "title": "Kabhi Kabhie Mere Dil Mein",
+    "artist": "Mukesh",
+    "album": "Kabhi Kabhie",
+    "year": 1976,
+    "genre": "Old Classic",
+    "tags": [
+      "nostalgic",
+      "romantic",
+      "calm"
+    ],
+    "id": "d510dd0f9923",
+    "era": "1970s",
+    "language": "hi"
+  },
+  {
+    "title": "Pal Pal Dil Ke Paas",
+    "artist": "Kishore Kumar",
+    "album": "Blackmail",
+    "year": 1973,
+    "genre": "Old Classic",
+    "tags": [
+      "nostalgic",
+      "romantic"
+    ],
+    "id": "0a984213561c",
+    "era": "1970s",
+    "language": "hi"
+  },
+  {
+    "title": "Chura Liya Hai Tumne",
+    "artist": "Asha Bhosle, Mohammed Rafi",
+    "album": "Yaadon Ki Baaraat",
+    "year": 1973,
+    "genre": "Old Classic",
+    "tags": [
+      "nostalgic",
+      "romantic",
+      "happy"
+    ],
+    "id": "89832d8ad134",
+    "era": "1970s",
+    "language": "hi"
+  },
+  {
+    "title": "Mere Sapno Ki Rani",
+    "artist": "Kishore Kumar",
+    "album": "Aradhana",
+    "year": 1969,
+    "genre": "Old Classic",
+    "tags": [
+      "nostalgic",
+      "happy",
+      "romantic"
+    ],
+    "id": "b1fda9802221",
+    "era": "1960s",
+    "language": "hi"
+  },
+  {
+    "title": "Yeh Dosti",
+    "artist": "Kishore Kumar, Manna Dey",
+    "album": "Sholay",
+    "year": 1975,
+    "genre": "Old Classic",
+    "tags": [
+      "nostalgic",
+      "happy"
+    ],
+    "id": "bcf7200c884a",
+    "era": "1970s",
+    "language": "hi"
+  },
+  {
+    "title": "Ek Ladki Ko Dekha",
+    "artist": "Kumar Sanu",
+    "album": "1942: A Love Story",
+    "year": 1994,
+    "genre": "90s",
+    "tags": [
+      "nostalgic",
+      "romantic",
+      "calm"
+    ],
+    "id": "0bf8441cbd11",
+    "era": "1990s",
+    "language": "hi"
+  },
+  {
+    "title": "Kuch Na Kaho",
+    "artist": "Kumar Sanu",
+    "album": "1942: A Love Story",
+    "year": 1994,
+    "genre": "90s",
+    "tags": [
+      "nostalgic",
+      "romantic"
+    ],
+    "id": "7b1f0e31e91a",
+    "era": "1990s",
+    "language": "hi"
+  },
+  {
+    "title": "Tum Se Milke",
+    "artist": "Suresh Wadkar",
+    "album": "Parinda",
+    "year": 1989,
+    "genre": "90s",
+    "tags": [
+      "nostalgic",
+      "romantic"
+    ],
+    "id": "e10aa590cf5c",
+    "era": "1980s",
+    "language": "hi"
+  },
+  {
+    "title": "Dil Chahta Hai",
+    "artist": "Shankar Mahadevan",
+    "album": "Dil Chahta Hai",
+    "year": 2001,
+    "genre": "2000s",
+    "tags": [
+      "happy",
+      "nostalgic",
+      "motivational"
+    ],
+    "id": "63b7e62963a6",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Kal Ho Naa Ho",
+    "artist": "Sonu Nigam",
+    "album": "Kal Ho Naa Ho",
+    "year": 2003,
+    "genre": "2000s",
+    "tags": [
+      "sad",
+      "nostalgic",
+      "motivational"
+    ],
+    "id": "112bd19b122e",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Aaoge Jab Tum",
+    "artist": "Ustad Rashid Khan",
+    "album": "Jab We Met",
+    "year": 2007,
+    "genre": "2000s",
+    "tags": [
+      "calm",
+      "romantic",
+      "nostalgic"
+    ],
+    "id": "23e03d854084",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Ae Maalik Tere Bande Hum",
+    "artist": "Lata Mangeshkar",
+    "album": "Do Aankhen Barah Haath",
+    "year": 1957,
+    "genre": "Devotional",
+    "tags": [
+      "devotional",
+      "calm",
+      "motivational"
+    ],
+    "id": "c7c906cd14b4",
+    "era": "1950s",
+    "language": "hi"
+  },
+  {
+    "title": "Achyutam Keshavam",
+    "artist": "Vishal Bhardwaj",
+    "album": "Bhajan",
+    "year": 2013,
+    "genre": "Devotional",
+    "tags": [
+      "devotional",
+      "calm"
+    ],
+    "id": "3fa0cdce0e91",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Hanuman Chalisa",
+    "artist": "Hariharan",
+    "album": "Shree Hanuman Chalisa",
+    "year": 2000,
+    "genre": "Devotional",
+    "tags": [
+      "devotional",
+      "calm",
+      "motivational"
+    ],
+    "id": "646eec915bad",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Raghupati Raghav Raja Ram",
+    "artist": "Lata Mangeshkar",
+    "album": "Bhajan",
+    "year": 1970,
+    "genre": "Devotional",
+    "tags": [
+      "devotional",
+      "calm",
+      "patriotic"
+    ],
+    "id": "5868952fa450",
+    "era": "1970s",
+    "language": "hi"
+  },
+  {
+    "title": "Vaishnav Jan To",
+    "artist": "Lata Mangeshkar",
+    "album": "Bhajan",
+    "year": 1970,
+    "genre": "Devotional",
+    "tags": [
+      "devotional",
+      "calm"
+    ],
+    "id": "4054ecdcea3f",
+    "era": "1970s",
+    "language": "hi"
+  },
+  {
+    "title": "Bulleya",
+    "artist": "Amit Mishra, Shilpa Rao",
+    "album": "Ae Dil Hai Mushkil",
+    "year": 2016,
+    "genre": "Sufi",
+    "tags": [
+      "sufi",
+      "romantic",
+      "energetic"
+    ],
+    "id": "0e6a264d7e84",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Arziyan",
+    "artist": "Javed Ali, Kailash Kher",
+    "album": "Delhi-6",
+    "year": 2009,
+    "genre": "Sufi",
+    "tags": [
+      "sufi",
+      "devotional",
+      "calm"
+    ],
+    "id": "8885e5dc92dd",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Khwaja Mere Khwaja",
+    "artist": "A. R. Rahman",
+    "album": "Jodhaa Akbar",
+    "year": 2008,
+    "genre": "Sufi",
+    "tags": [
+      "sufi",
+      "devotional",
+      "calm"
+    ],
+    "id": "05cd235b5bec",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Piya Haji Ali",
+    "artist": "A. R. Rahman, Srinivas",
+    "album": "Fiza",
+    "year": 2000,
+    "genre": "Sufi",
+    "tags": [
+      "sufi",
+      "devotional"
+    ],
+    "id": "5c0353cad178",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Kabhi Jo Baadal Barse",
+    "artist": "Arijit Singh",
+    "album": "Jackpot",
+    "year": 2013,
+    "genre": "Sufi",
+    "tags": [
+      "sad",
+      "romantic",
+      "calm"
+    ],
+    "id": "518d7392eb1f",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Nimbooda",
+    "artist": "Kavita Krishnamurthy",
+    "album": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "genre": "Folk",
+    "tags": [
+      "folk",
+      "dance",
+      "happy"
+    ],
+    "id": "66fe210e8aa5",
+    "era": "1990s",
+    "language": "hi"
+  },
+  {
+    "title": "Chaudhary",
+    "artist": "Mame Khan, Amit Trivedi",
+    "album": "Coke Studio India",
+    "year": 2015,
+    "genre": "Folk",
+    "tags": [
+      "folk",
+      "energetic",
+      "happy"
+    ],
+    "id": "6df498f9cfbe",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Ghoomar",
+    "artist": "Shreya Ghoshal, Swaroop Khan",
+    "album": "Padmaavat",
+    "year": 2018,
+    "genre": "Folk",
+    "tags": [
+      "folk",
+      "dance",
+      "happy"
+    ],
+    "id": "c7e5705ba7bd",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Genda Phool",
+    "artist": "Rekha Bhardwaj, Shraddha Pandit",
+    "album": "Delhi-6",
+    "year": 2009,
+    "genre": "Folk",
+    "tags": [
+      "folk",
+      "happy",
+      "dance"
+    ],
+    "id": "b6587762a9e7",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Maa Tujhe Salaam",
+    "artist": "A. R. Rahman",
+    "album": "Vande Mataram",
+    "year": 1997,
+    "genre": "Patriotic",
+    "tags": [
+      "patriotic",
+      "motivational",
+      "energetic"
+    ],
+    "id": "397a8c576bf3",
+    "era": "1990s",
+    "language": "hi"
+  },
+  {
+    "title": "Ae Watan",
+    "artist": "Arijit Singh",
+    "album": "Raazi",
+    "year": 2018,
+    "genre": "Patriotic",
+    "tags": [
+      "patriotic",
+      "calm",
+      "sad"
+    ],
+    "id": "c71471b1aea3",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Teri Mitti",
+    "artist": "B Praak",
+    "album": "Kesari",
+    "year": 2019,
+    "genre": "Patriotic",
+    "tags": [
+      "patriotic",
+      "sad",
+      "motivational"
+    ],
+    "id": "fa0f6f57a9a5",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Rang De Basanti",
+    "artist": "Daler Mehndi, Chitra",
+    "album": "Rang De Basanti",
+    "year": 2006,
+    "genre": "Patriotic",
+    "tags": [
+      "patriotic",
+      "energetic",
+      "motivational"
+    ],
+    "id": "b03b7f12cf0e",
+    "era": "2000s",
+    "language": "hi"
+  },
+  {
+    "title": "Sandese Aate Hain",
+    "artist": "Sonu Nigam, Roop Kumar Rathod",
+    "album": "Border",
+    "year": 1997,
+    "genre": "Patriotic",
+    "tags": [
+      "patriotic",
+      "sad",
+      "nostalgic"
+    ],
+    "id": "c0e00403304d",
+    "era": "1990s",
+    "language": "hi"
+  },
+  {
+    "title": "Choo Lo",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
+    "year": 2015,
+    "genre": "Indie",
+    "tags": [
+      "indie",
+      "romantic",
+      "calm"
+    ],
+    "id": "8625bb5deefc",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Khudi",
+    "artist": "The Local Train",
+    "album": "Vaaqif",
+    "year": 2018,
+    "genre": "Indie",
+    "tags": [
+      "indie",
+      "motivational",
+      "energetic"
+    ],
+    "id": "dc068fd9c458",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Kho Gaye Hum Kahan",
+    "artist": "Jasleen Royal, Prateek Kuhad",
+    "album": "Baar Baar Dekho",
+    "year": 2016,
+    "genre": "Indie",
+    "tags": [
+      "indie",
+      "calm",
+      "nostalgic"
+    ],
+    "id": "4a631f611372",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Kasoor",
+    "artist": "Prateek Kuhad",
+    "album": "Kasoor",
+    "year": 2021,
+    "genre": "Indie",
+    "tags": [
+      "indie",
+      "sad",
+      "romantic",
+      "calm"
+    ],
+    "id": "886d7fa65e50",
+    "era": "2020s",
+    "language": "hi"
+  },
+  {
+    "title": "Baarishein",
+    "artist": "Anuv Jain",
+    "album": "Baarishein",
+    "year": 2019,
+    "genre": "Indie",
+    "tags": [
+      "indie",
+      "calm",
+      "romantic"
+    ],
+    "id": "0c89b2156099",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Dil Beparvah",
+    "artist": "Ankur Tewari",
+    "album": "Kya Dilli Kya Lahore",
+    "year": 2014,
+    "genre": "Indie",
+    "tags": [
+      "indie",
+      "calm",
+      "motivational"
+    ],
+    "id": "5e2b06a69ed9",
+    "era": "2010s",
+    "language": "hi"
+  },
+  {
+    "title": "Riha",
+    "artist": "Shirley Setia, Anurag Saikia",
+    "album": "Riha",
+    "year": 2020,
+    "genre": "Indie",
+    "tags": [
+      "indie",
+      "calm",
+      "romantic"
+    ],
+    "id": "f1d7167fb6a3",
+    "era": "2020s",
+    "language": "hi"
+  }
+]

@@ -1,0 +1,8 @@
+# Real transformer / CLAP stack. ~3-5 GB once model weights are downloaded.
+# Install with:   pip install -r backend/requirements-ml.txt
+# Then:           python scripts/download_models.py
+# Then set SOULSEEK_USE_REAL_MODELS=1 in .env
+torch>=2.2
+transformers>=4.44
+sentence-transformers>=3.0
+sentencepiece>=0.2

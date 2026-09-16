@@ -1,0 +1,439 @@
+<title>SoulSeek PBL 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --ground:#0c0a09; --surface:#1c1917; --surface-2:#231f1d; --line:#292524;
+    --text:#e7e5e4; --muted:#a8a29e; --faint:#57534e;
+    --accent:#f59e0b; --accent-soft:rgba(245,158,11,.15); --accent-line:rgba(245,158,11,.32);
+    --good:#34d399; --bad:#fb7185;
+    --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
+    --rail:260px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--ground);color:var(--text);font-family:var(--sans);
+       -webkit-font-smoothing:antialiased;line-height:1.55}
+  h1,h2,h3{text-wrap:balance;line-height:1.15;font-weight:800;letter-spacing:-.02em}
+  .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+  .rail{position:fixed;inset-block:0;left:0;width:var(--rail);background:var(--surface);
+        border-right:1px solid var(--line);padding:1.5rem 1.1rem;display:flex;
+        flex-direction:column;gap:1rem;z-index:50;overflow-y:auto}
+  .brand{display:flex;align-items:center;gap:.8rem;padding-bottom:1.1rem;border-bottom:1px solid var(--line)}
+  .brand-mark{width:42px;height:42px;border-radius:12px;background:var(--accent);color:#0c0a09;
+              display:grid;place-items:center;font-weight:800;font-size:1.05rem;flex:none}
+  .brand-name{font-weight:800;font-size:1rem}
+  .brand-sub{font-size:.66rem;color:var(--faint);letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+  .rail nav{display:flex;flex-direction:column;gap:.1rem;flex:1}
+  .rail nav a{display:block;padding:.5rem .75rem;border-radius:8px;color:var(--muted);
+              font-size:.82rem;font-weight:500;text-decoration:none;border:1px solid transparent;
+              transition:background .18s,color .18s}
+  .rail nav a:hover{background:rgba(255,255,255,.04);color:var(--text)}
+  .rail nav a.on{background:var(--accent-soft);color:var(--accent);border-color:var(--accent-line)}
+  .rail footer{font-size:.68rem;color:var(--faint);border-top:1px solid var(--line);padding-top:.9rem;line-height:1.7}
+
+  .page{margin-left:var(--rail);padding:0 clamp(1rem,4vw,3rem) 4rem}
+  section{padding-block:clamp(2rem,4vw,3.2rem);border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+  section:last-of-type{border-bottom:0}
+  .eyebrow{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);
+           font-weight:700;margin-bottom:.55rem}
+  h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin-bottom:.55rem}
+  h3{font-size:.98rem;margin-bottom:.35rem}
+  .lede{color:var(--muted);max-width:66ch;font-size:.95rem}
+  .mt{margin-top:1.3rem}
+
+  .hero{padding-block:clamp(2.5rem,6vw,4rem)}
+  .hero h1{font-size:clamp(2.1rem,5.5vw,3.4rem);margin:.4rem 0 .9rem}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .pills{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.3rem}
+  .pill{border:1px solid var(--line);background:var(--surface);border-radius:999px;
+        padding:.32rem .8rem;font-size:.74rem;font-weight:600;color:var(--muted)}
+  .pill.hot{border-color:var(--accent-line);color:var(--accent);background:var(--accent-soft)}
+
+  .grid{display:grid;gap:.9rem}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+  .g6{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:1rem 1.1rem}
+  .card p{color:var(--muted);font-size:.85rem}
+
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:.95rem 1rem}
+  .stat .n{font-family:var(--mono);font-size:1.6rem;font-weight:700;color:var(--accent);line-height:1}
+  .stat .k{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--faint);
+           font-weight:700;margin-top:.45rem}
+
+  ul.t{list-style:none;display:flex;flex-direction:column;gap:.38rem;margin-top:.6rem}
+  ul.t li{display:flex;gap:.55rem;font-size:.85rem;color:var(--muted)}
+  ul.t li::before{content:"✓";color:var(--good);font-weight:800;flex:none}
+  ul.x li::before{content:"✕";color:var(--bad)}
+  ul.n{counter-reset:s}
+  ul.n li::before{counter-increment:s;content:counter(s);color:var(--accent);font-family:var(--mono);
+                  font-size:.75rem;font-weight:700;flex:none;width:1rem}
+
+  .sig{display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:center;
+       padding:.62rem 0;border-bottom:1px solid var(--line)}
+  .sig:last-child{border-bottom:0}
+  .sig-name{font-weight:600;font-size:.88rem}
+  .sig-desc{font-size:.76rem;color:var(--muted)}
+  .sig-w{font-family:var(--mono);font-weight:700;font-size:.95rem}
+  .bar{height:4px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden;margin-top:.35rem}
+  .bar i{display:block;height:100%;border-radius:99px}
+
+  .term{background:#000;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .term header{display:flex;align-items:center;gap:.4rem;padding:.55rem .8rem;
+               border-bottom:1px solid var(--line);background:var(--surface)}
+  .dot{width:9px;height:9px;border-radius:99px}
+  .term header span:last-child{margin-left:.55rem;font-size:.72rem;color:var(--faint);font-family:var(--mono)}
+  .term pre{margin:0;padding:.9rem;overflow-x:auto;font-family:var(--mono);font-size:.74rem;
+            line-height:1.7;color:#d6d3d1}
+  .term .ok{color:var(--good)} .term .hi{color:var(--accent)} .term .dim{color:var(--faint)}
+
+  .plane{position:relative;aspect-ratio:1;max-width:340px;width:100%;border:1px solid var(--line);
+         border-radius:13px;background:
+         radial-gradient(circle at 78% 22%,rgba(245,158,11,.14),transparent 55%),
+         radial-gradient(circle at 22% 78%,rgba(96,165,250,.13),transparent 55%),var(--surface)}
+  .plane .ax{position:absolute;background:var(--line)}
+  .plane .ax.h{left:0;right:0;top:50%;height:1px}
+  .plane .ax.v{top:0;bottom:0;left:50%;width:1px}
+  .plane .q{position:absolute;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;
+            color:var(--faint);font-weight:700}
+  .mood{position:absolute;transform:translate(-50%,-50%);font-size:.68rem;font-weight:600;
+        background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+        padding:.18rem .5rem;white-space:nowrap;color:var(--text)}
+  .mood.k{border-color:var(--accent-line);color:var(--accent);background:var(--accent-soft)}
+
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+  .ba>div{border-radius:12px;padding:.9rem 1rem;border:1px solid var(--line)}
+  .ba .b{border-color:rgba(251,113,133,.3)}
+  .ba .a{border-color:rgba(52,211,153,.3)}
+  .ba h3{font-size:.85rem}
+  .ba .v{font-family:var(--mono);font-size:1.35rem;font-weight:700;margin-top:.3rem}
+
+  .slot{border:1px dashed var(--line);border-radius:12px;padding:1.4rem 1rem;text-align:center;background:var(--surface-2)}
+  .slot strong{display:block;color:var(--muted);font-size:.83rem;font-weight:600;margin-bottom:.25rem}
+  .slot p{font-size:.75rem;color:var(--faint);font-family:var(--mono)}
+
+  code{font-family:var(--mono);font-size:.85em;background:var(--surface-2);border:1px solid var(--line);
+       border-radius:5px;padding:.08em .35em;color:var(--accent)}
+  .note{border-left:2px solid var(--accent);padding-left:.85rem;color:var(--muted);font-size:.83rem}
+
+  @media (max-width:900px){
+    :root{--rail:0px}
+    .rail{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line);
+          flex-direction:row;flex-wrap:wrap;align-items:center;gap:.7rem;padding:.9rem}
+    .rail nav{flex-direction:row;flex-wrap:wrap;flex:1 1 100%}
+    .rail nav a{padding:.35rem .55rem;font-size:.75rem}
+    .brand{border-bottom:0;padding-bottom:0}
+    .rail footer{display:none}
+    .page{margin-left:0}
+    .ba{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+</style>
+
+<aside class="rail">
+  <div class="brand">
+    <div class="brand-mark">SS</div>
+    <div><div class="brand-name">SoulSeek</div><div class="brand-sub">PBL 2026</div></div>
+  </div>
+  <nav id="nav">
+    <a href="#overview" class="on">Overview</a>
+    <a href="#problem">Problem</a>
+    <a href="#solution">Solution</a>
+    <a href="#signals">5 Signals</a>
+    <a href="#mood">Arousal / Valence</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#stack">Tech Stack</a>
+    <a href="#results">Results</a>
+    <a href="#credits">Credits</a>
+  </nav>
+  <footer>Dept. of CSE<br>Manipal University Jaipur<br>PBL End Term · 2026</footer>
+</aside>
+
+<main class="page">
+
+  <section id="overview" class="hero">
+    <div class="eyebrow">PBL End Term Project · 2026</div>
+    <h1>Music that understands<br>how you <em>feel</em>.</h1>
+    <p class="lede">
+      Describe a mood in English, Hindi or Hinglish. SoulSeek ranks a locally-analysed
+      Hindi and Marathi catalogue by emotional fit and shows why each song was picked.
+      Runs fully offline after preprocessing.
+    </p>
+    <div class="pills">
+      <span class="pill hot">5-signal ensemble</span>
+      <span class="pill">Offline runtime</span>
+      <span class="pill">Zero API keys</span>
+      <span class="pill">Hindi + Marathi</span>
+      <span class="pill">Explainable</span>
+    </div>
+    <div class="grid g4 mt">
+      <div class="stat"><div class="n">486</div><div class="k">Songs analysed</div></div>
+      <div class="stat"><div class="n">5</div><div class="k">Fused signals</div></div>
+      <div class="stat"><div class="n">&lt;50<span style="font-size:.9rem">ms</span></div><div class="k">Query time</div></div>
+      <div class="stat"><div class="n">0</div><div class="k">API keys</div></div>
+    </div>
+  </section>
+
+  <section id="problem">
+    <div class="eyebrow">01 · Problem</div>
+    <h2>Genres don't describe feelings</h2>
+    <p class="lede">Two songs tagged <em>Romantic</em> can be euphoric and devastating. Genre describes how music was made, not how it lands.</p>
+    <div class="grid g2 mt">
+      <div class="card">
+        <h3>Existing approaches</h3>
+        <ul class="t x">
+          <li>Genre filters can't express mixed moods</li>
+          <li>Collaborative filtering needs a large user base</li>
+          <li>Keyword search fails on Hinglish</li>
+          <li>Cloud services give no reason for their picks</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What we needed</h3>
+        <ul class="t">
+          <li>Free-text mood input, Hindi and Hinglish</li>
+          <li>Lyrics + audio + meaning + genre in one score</li>
+          <li>A visible reason for every recommendation</li>
+          <li>Full offline operation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="solution">
+    <div class="eyebrow">02 · Solution</div>
+    <h2>Analyse once, recommend forever</h2>
+    <p class="lede">Every expensive operation runs once. At runtime the engine only compares vectors already in memory.</p>
+    <div class="grid g2 mt">
+      <div class="card">
+        <h3 style="color:var(--accent)">Preprocessing · online</h3>
+        <ul class="t n">
+          <li>Import catalogue → SQLite</li>
+          <li>Fetch 30s previews + artwork (iTunes)</li>
+          <li>Fetch lyrics (LRCLIB, duration-matched)</li>
+          <li>librosa: BPM, MFCC, chroma, key</li>
+          <li>Lyrics emotion → 9 dimensions</li>
+          <li>Semantic + CLAP vectors → BLOBs</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="color:var(--good)">Runtime · offline</h3>
+        <ul class="t n">
+          <li>User types a feeling</li>
+          <li>Mood → 9 emotions</li>
+          <li>→ valence / arousal point</li>
+          <li>→ target audio profile</li>
+          <li>5 signals scored, calibrated, fused</li>
+          <li>Ranked, with per-song reasons</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="signals">
+    <div class="eyebrow">03 · Ensemble</div>
+    <h2>Five signals, one score</h2>
+    <p class="lede">Lyrics miss instrumentals, audio misses meaning, embeddings miss sound. Each covers the others' blind spots.</p>
+
+    <div class="grid g2 mt">
+      <div class="card">
+        <div class="sig">
+          <div><div class="sig-name">Lyrics emotion</div><div class="sig-desc">9-dim emotion vector vs. mood</div>
+            <div class="bar"><i style="width:25%;background:#f472b6"></i></div></div>
+          <div class="sig-w" style="color:#f472b6">25%</div>
+        </div>
+        <div class="sig">
+          <div><div class="sig-name">Audio mood</div><div class="sig-desc">Measured profile vs. target profile</div>
+            <div class="bar"><i style="width:25%;background:#5eead4"></i></div></div>
+          <div class="sig-w" style="color:#5eead4">25%</div>
+        </div>
+        <div class="sig">
+          <div><div class="sig-name">Semantic similarity</div><div class="sig-desc">384-dim multilingual embeddings</div>
+            <div class="bar"><i style="width:20%;background:#a78bfa"></i></div></div>
+          <div class="sig-w" style="color:#a78bfa">20%</div>
+        </div>
+        <div class="sig">
+          <div><div class="sig-name">CLAP audio–text</div><div class="sig-desc">Caption vs. waveform similarity</div>
+            <div class="bar"><i style="width:20%;background:#fbbf24"></i></div></div>
+          <div class="sig-w" style="color:#fbbf24">20%</div>
+        </div>
+        <div class="sig">
+          <div><div class="sig-name">Genre compatibility</div><div class="sig-desc">Genre and tags → emotion space</div>
+            <div class="bar"><i style="width:10%;background:#60a5fa"></i></div></div>
+          <div class="sig-w" style="color:#60a5fa">10%</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="color:var(--accent)">Key contribution — score calibration</h3>
+        <p>Raw cosine between sparse emotion vectors collapses near zero, so every song displays
+           the same number. Our first build showed <strong style="color:var(--bad)">1% on every
+           row</strong>. Each signal is now blended with its percentile rank across the catalogue
+           before fusion — ordering preserved, scale made informative.</p>
+        <p class="mono" style="margin-top:.7rem;font-size:.75rem;color:var(--muted)">calibrated = 0.35·raw + 0.65·percentile</p>
+        <div class="ba" style="margin-top:.9rem">
+          <div class="b"><h3 style="color:var(--bad)">Before</h3><div class="v" style="color:var(--bad)">0.2 pp</div><p style="font-size:.76rem">score spread</p></div>
+          <div class="a"><h3 style="color:var(--good)">After</h3><div class="v" style="color:var(--good)">4–11 pp</div><p style="font-size:.76rem">score spread</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="note mt">Weights live in <code>.env</code>, are overridable per request, and the UI has live sliders. Missing signals are excluded and declared, never invented.</p>
+  </section>
+
+  <section id="mood">
+    <div class="eyebrow">04 · Mood model</div>
+    <h2>Russell's valence–arousal plane</h2>
+    <p class="lede">Query and songs both resolve to a point on the same plane, which makes them directly comparable.</p>
+    <div class="grid g2 mt" style="align-items:start">
+      <div>
+        <div class="plane" aria-label="Valence–arousal plane">
+          <div class="ax h"></div><div class="ax v"></div>
+          <div class="q" style="top:.5rem;left:.6rem">Intense</div>
+          <div class="q" style="top:.5rem;right:.6rem">Joyful</div>
+          <div class="q" style="bottom:.5rem;left:.6rem">Low</div>
+          <div class="q" style="bottom:.5rem;right:.6rem">Peaceful</div>
+          <div class="mood" style="left:18%;top:11%">Angry</div>
+          <div class="mood k" style="left:74%;top:14%">Energetic</div>
+          <div class="mood" style="left:80%;top:31%">Happy</div>
+          <div class="mood" style="left:73%;top:56%">Romantic</div>
+          <div class="mood" style="left:70%;top:72%">Devotional</div>
+          <div class="mood" style="left:60%;top:88%">Calm</div>
+          <div class="mood" style="left:44%;top:68%">Nostalgic</div>
+          <div class="mood k" style="left:16%;top:74%">Sad</div>
+          <div class="mood" style="left:18%;top:90%">Lonely</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Three passes decide the mood</h3>
+        <ul class="t">
+          <li><strong>Lexical 45%</strong> — 218-term lexicon: English, romanised Hindi, Devanagari; negation, intensifiers, typos</li>
+          <li><strong>Semantic 30%</strong> — cosine against per-emotion anchor sentences</li>
+          <li><strong>Transformer 25%</strong> — emotion classifier, when real models are enabled</li>
+        </ul>
+        <p class="mono mt" style="font-size:.76rem;color:var(--muted);margin-top:.9rem">
+"main udaas hoon, sukoon chahiye"<br>&nbsp;&nbsp;→ Sad + Calm · V 0.37 · A 0.16</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture">
+    <div class="eyebrow">05 · Architecture</div>
+    <h2>System design</h2>
+    <div class="grid g3 mt">
+      <div class="card"><h3>Frontend</h3><p class="mono" style="font-size:.76rem;line-height:1.85">React 18 + TypeScript<br>Vite · Tailwind · zustand<br>9 pages</p></div>
+      <div class="card"><h3>Backend</h3><p class="mono" style="font-size:.76rem;line-height:1.85">FastAPI · Pydantic<br>Service layer<br>~20 endpoints</p></div>
+      <div class="card"><h3>Storage</h3><p class="mono" style="font-size:.76rem;line-height:1.85">SQLite · 9 tables<br>FTS5 index<br>NumPy feature store</p></div>
+    </div>
+    <div class="grid g2 mt">
+      <div class="slot"><strong>Figure 1 — Application screenshots</strong><p>add your PNGs here</p></div>
+      <div class="slot"><strong>Figure 2 — Data flow diagram</strong><p>add your PNG here</p></div>
+    </div>
+    <p class="note mt">Data sources: <strong>LRCLIB</strong> for lyrics and <strong>iTunes Search API</strong> for official 30-second previews — both keyless. No full-length commercial audio is downloaded.</p>
+  </section>
+
+  <section id="stack">
+    <div class="eyebrow">06 · Stack</div>
+    <h2>Technologies</h2>
+    <div class="grid g6 mt">
+      <div class="card"><h3>Python</h3><p>Core</p></div>
+      <div class="card"><h3>FastAPI</h3><p>Backend</p></div>
+      <div class="card"><h3>SQLite</h3><p>Database + FTS5</p></div>
+      <div class="card"><h3>librosa</h3><p>Audio analysis</p></div>
+      <div class="card"><h3>NumPy</h3><p>Feature store</p></div>
+      <div class="card"><h3>MiniLM</h3><p>Embeddings 384-d</p></div>
+      <div class="card"><h3>CLAP</h3><p>htsat-unfused</p></div>
+      <div class="card"><h3>DistilRoBERTa</h3><p>Lyrics emotion</p></div>
+      <div class="card"><h3>React + TS</h3><p>Frontend</p></div>
+      <div class="card"><h3>Tailwind</h3><p>Styling</p></div>
+      <div class="card"><h3>LRCLIB</h3><p>Lyrics API</p></div>
+      <div class="card"><h3>iTunes API</h3><p>Previews</p></div>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="eyebrow">07 · Results</div>
+    <h2>Measured behaviour</h2>
+    <p class="lede">Output of <code>scripts/verify.py</code> — eight fixed queries run against the live database.</p>
+    <div class="term mt">
+      <header>
+        <span class="dot" style="background:#fb7185"></span>
+        <span class="dot" style="background:#fbbf24"></span>
+        <span class="dot" style="background:#34d399"></span>
+        <span>python scripts/verify.py</span>
+      </header>
+<pre>  <span class="ok">PASS</span>  catalogue populated      486 songs
+  <span class="ok">PASS</span>  audio features           486/486
+  <span class="ok">PASS</span>  semantic vectors         486/486  dim 384
+  <span class="ok">PASS</span>  CLAP vectors             486/486
+  <span class="ok">PASS</span>  no null features · BPM in range
+  <span class="ok">PASS</span>  8 mood playlists · 0 empty
+
+  <span class="dim">query                 valence arousal  top  spread artists</span>
+  Sad + Lonely           0.36   0.12    94%   8pp     9
+  Energetic + Happy      0.74   0.87    91%   8pp    10
+  Devotional + Calm      0.68   0.11    93%  10pp     8
+  Happy + Energetic      0.73   0.81    95%  11pp    10
+
+  <span class="ok">PASS</span>  scores spread out · min 3.9pp
+  <span class="ok">PASS</span>  mood labels differ across queries
+<span class="ok">  All checks passed.</span></pre>
+    </div>
+    <div class="grid g3 mt">
+      <div class="card"><h3>Mood separation</h3><p>8 queries → 8 distinct labels, each in the correct quadrant.</p></div>
+      <div class="card"><h3>Score spread</h3><p>4–11 pp between 1st and 10th. Build fails below 3 pp.</p></div>
+      <div class="card"><h3>Artist diversity</h3><p>8–10 distinct artists per set of 10.</p></div>
+    </div>
+    <p class="note mt">Precision@k is not reported: it needs a labelled relevance set, which this project does not yet have. Building one is the first item of future work.</p>
+  </section>
+
+  <section id="credits">
+    <div class="eyebrow">08 · Credits</div>
+    <h2>Academic credits</h2>
+    <div class="grid g2 mt">
+      <div class="card">
+        <h3>Project</h3>
+        <p class="mono" style="font-size:.78rem;line-height:1.95;margin-top:.35rem">
+          SoulSeek — mood-aware music recommendation<br>
+          PBL End Term Project · 2026<br>
+          Dept. of Computer Science &amp; Engineering<br>
+          Manipal University Jaipur
+        </p>
+      </div>
+      <div class="card">
+        <h3>References</h3>
+        <p style="font-size:.81rem;line-height:1.85">
+          Russell (1980) — circumplex model of affect<br>
+          Thayer (1989) — biopsychology of mood and arousal<br>
+          Krumhansl &amp; Kessler (1982) — key-finding profiles<br>
+          Wu et al. (2023) — CLAP<br>
+          Reimers &amp; Gurevych (2019) — Sentence-BERT<br>
+          McFee et al. — librosa
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  (function () {
+    var links = Array.prototype.slice.call(document.querySelectorAll('#nav a'));
+    var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    if (!('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var i = sections.indexOf(e.target);
+        if (i < 0) return;
+        links.forEach(function (l) { l.classList.remove('on'); });
+        links[i].classList.add('on');
+      });
+    }, { rootMargin: '-15% 0px -70% 0px' });
+    sections.forEach(function (s) { if (s) obs.observe(s); });
+  })();
+</script>
