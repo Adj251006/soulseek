@@ -1,9 +1,9 @@
 # SoulSeek
 
-**AI-based mood-aware Hindi music recommendation system.**
+**AI-based mood-aware Hindi and Marathi music recommendation system.**
 
 You describe how you feel, in a sentence — English, Hindi or Hinglish — and SoulSeek
-ranks a curated Hindi catalogue by how well each song matches that emotion, then shows
+ranks a curated Hindi and Marathi catalogue by how well each song matches that emotion, then shows
 you exactly *why* each song was chosen.
 
 ```
@@ -13,7 +13,7 @@ Mood understanding  →  Calm + Lonely   V 0.42   A 0.11
         ↓
 Lyrics emotion · Audio profile · Semantic similarity · CLAP · Genre fit
         ↓
-Ranked Hindi songs, each with its own score breakdown
+Ranked songs, each with its own score breakdown
 ```
 
 No API keys. No paid services. Runs completely offline once the data has been prepared.
@@ -39,7 +39,7 @@ pip install -r backend/requirements.txt
 cp .env.example .env
 
 python scripts/test_coverage.py      # optional: check how many songs the APIs cover
-python scripts/run_pipeline.py       # build the database (~4 min for 102 songs)
+python scripts/run_pipeline.py       # build the database
 
 cd frontend && npm install && npm run build && cd ..
 python backend/main.py               # serves API + UI on :8000
@@ -252,7 +252,7 @@ soulseek/
 │   └── src/{components,pages,layouts,hooks,services,store,types,utils}
 ├── scripts/                         preprocessing pipeline
 └── data/
-    ├── catalogue/                   102 curated Hindi songs (metadata)
+    ├── catalogue/                   481 curated songs: 425 Hindi, 56 Marathi (metadata)
     ├── raw/{audio,lyrics}/          fetched during preprocessing
     ├── processed/                   intermediate features
     └── database/soulseek.db         the local database
@@ -302,9 +302,9 @@ Interactive docs: **http://127.0.0.1:8000/docs**
 
 ## 11 · What's implemented
 
-- 102-song curated Hindi catalogue spanning 14 genres and six decades
+- 481-song curated catalogue (425 Hindi, 56 Marathi) spanning 14 genres and six decades
 - SQLite schema with FTS5 search, 9 tables
-- Librosa audio analysis, all 102 songs
+- Librosa audio analysis
 - Multilingual mood understanding (English / Hindi / Hinglish)
 - Semantic embeddings with a real-model path and a working fallback
 - CLAP integration with a working fallback
