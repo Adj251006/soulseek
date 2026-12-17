@@ -361,6 +361,56 @@ class MoodAnalyzer:
         )
 
 
+def profile_from_emotions(
+    emotions: dict[str, float],
+    *,
+    query: str = "",
+    matched_terms: list[str] | None = None,
+    signals: dict[str, Any] | None = None,
+    confidence: float | None = None,
+) -> MoodProfile:
+    """Build a MoodProfile from a distribution that did not come from text.
+
+    The camera path (services/face_emotion.py) produces an emotion
+    distribution directly, so it has no lexical, semantic or transformer pass
+    to fuse - but it must still land in exactly the shape the recommendation
+    engine consumes, or the two input routes would drift apart.
+    """
+    fused = _normalise({e: max(0.0, float(emotions.get(e, 0.0))) for e in EMOTIONS})
+    valence = sum(fused[e] * EMOTION_VA[e][0] for e in EMOTIONS)
+    arousal = sum(fused[e] * EMOTION_VA[e][1] for e in EMOTIONS)
+    ordered = sorted(fused.items(), key=lambda kv: kv[1], reverse=True)
+
+    if confidence is None:
+        top_share = ordered[0][1]
+        entropy = -sum(v * math.log(v + 1e-9) for v in fused.values()) / math.log(len(EMOTIONS))
+        confidence = float(np.clip(
+            0.25 + 0.9 * (top_share - 1.0 / len(EMOTIONS)) + 0.35 * (1 - entropy), 0.1, 0.97))
+
+    return MoodProfile(
+        query=query,
+        emotions=fused,
+        valence=float(np.clip(valence, 0, 1)),
+        arousal=float(np.clip(arousal, 0, 1)),
+        label=_label(ordered),
+        quadrant=_quadrant(valence, arousal),
+        primary_emotion=ordered[0][0],
+        secondary_emotions=[e for e, v in ordered[1:4] if v > 0.08],
+        confidence=float(np.clip(confidence, 0.1, 0.97)),
+        matched_terms=list(matched_terms or []),
+        signals=signals or {},
+    )
+
+
+def blend_emotions(
+    a: dict[str, float], b: dict[str, float], weight_a: float = 0.5,
+) -> dict[str, float]:
+    """Mix two emotion distributions, e.g. a face reading and typed words."""
+    wa = float(np.clip(weight_a, 0.0, 1.0))
+    an, bn = _normalise(dict(a)), _normalise(dict(b))
+    return _normalise({e: wa * an.get(e, 0.0) + (1 - wa) * bn.get(e, 0.0) for e in EMOTIONS})
+
+
 def target_audio_profile(mood: MoodProfile) -> dict[str, float]:
     """What a song matching this mood should *sound* like.
 

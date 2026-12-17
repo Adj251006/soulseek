@@ -32,7 +32,7 @@ SONGS = [
     ("Aga Bai Arrecha", "Shankar Mahadevan", "Aga Bai Arrecha", 2004, "Happy", ["happy", "dance", "folk"]),
     ("Morya Morya", "Ajay Gogavale", "Ganesh Bhakti", 2008, "Devotional", ["devotional", "energetic", "party"]),
     ("Mauli Mauli", "Ajay Gogavale", "Lai Bhaari", 2014, "Devotional", ["devotional", "motivational", "energetic"]),
-    ("Mi Raat Takli", "Hari Haran, Bela Shende", "Jogwa", 2009, "Folk", ["folk", "sad", "devotional"]),
+    ("Mi Raat Takli", "Hari Haran, Bela Shende", "Jogwa", 2009, "Folk", ["folk", "sad", "nostalgic"]),
     ("Jiv Rangla", "Hariharan, Shreya Ghoshal", "Jogwa", 2009, "Romantic", ["romantic", "calm", "folk"]),
     ("Lallati Bhandar", "Ajay Gogavale", "Jogwa", 2009, "Folk", ["folk", "devotional", "energetic"]),
     ("Mala Ved Lagale Premache", "Shreya Ghoshal", "Jogwa", 2009, "Romantic", ["romantic", "calm", "folk"]),

@@ -13,7 +13,7 @@ SONGS = [
     ("Ae Mere Watan Ke Logon", "Lata Mangeshkar", "Desh Bhakti", 1963, "Patriotic", ["patriotic", "sad", "nostalgic"]),
     ("Vande Mataram", "Lata Mangeshkar", "Anand Math", 1952, "Patriotic", ["patriotic", "devotional", "nostalgic"]),
     ("Saare Jahan Se Achha", "Lata Mangeshkar", "Desh Bhakti", 1960, "Patriotic", ["patriotic", "nostalgic", "motivational"]),
-    ("Jana Gana Mana", "A. R. Rahman", "Jana Gana Mana", 2000, "Patriotic", ["patriotic", "devotional"]),
+    ("Jana Gana Mana", "A. R. Rahman", "Jana Gana Mana", 2000, "Patriotic", ["patriotic", "nostalgic"]),
     ("Kar Chale Hum Fida", "Mohammed Rafi", "Haqeeqat", 1964, "Patriotic", ["patriotic", "sad", "motivational"]),
     ("Mera Rang De Basanti Chola", "Mahendra Kapoor", "Shaheed", 1965, "Patriotic", ["patriotic", "motivational", "energetic"]),
     ("Aye Meri Zohra Jabeen", "Manna Dey", "Waqt", 1965, "Old Classic", ["happy", "nostalgic", "romantic"]),
@@ -42,7 +42,7 @@ SONGS = [
     ("Aigiri Nandini", "Rajalakshmee Sanjay", "Mahishasura Mardini", 2010, "Devotional", ["devotional", "energetic", "motivational"]),
     ("Shiv Tandav Stotram", "Shankar Mahadevan", "Shiv Stuti", 2015, "Devotional", ["devotional", "energetic", "motivational"]),
     ("Deva Shree Ganesha", "Ajay Gogavale", "Agneepath", 2012, "Devotional", ["devotional", "energetic", "motivational"]),
-    ("Sadda Dil Vi Tu (Ga Ga Ganpati)", "Hard Kaur", "ABCD", 2013, "Devotional", ["devotional", "dance", "party"]),
+    ("Sadda Dil Vi Tu (Ga Ga Ganpati)", "Hard Kaur", "ABCD", 2013, "Party", ["dance", "party", "energetic"]),
     ("Mann Mohana", "Shreya Ghoshal", "Jodhaa Akbar", 2008, "Devotional", ["devotional", "calm", "romantic"]),
     ("Shri Krishna Govind Hare Murari", "Jagjit Singh", "Bhajan", 1996, "Devotional", ["devotional", "calm"]),
     ("Gayatri Mantra", "Anuradha Paudwal", "Mantra", 1998, "Devotional", ["devotional", "calm"]),
@@ -82,8 +82,8 @@ SONGS = [
     ("Banno", "Brijesh Shandaliya, Swati Sharma", "Tanu Weds Manu Returns", 2015, "Folk", ["folk", "party", "dance"]),
     ("Sawaar Loon", "Monali Thakur", "Lootera", 2013, "Folk", ["romantic", "calm", "nostalgic"]),
     ("Kaise Mujhe Tum Mil Gaye", "Benny Dayal", "Ghajini", 2008, "Romantic", ["romantic", "calm"]),
-    ("Ghar More Pardesiya", "Shreya Ghoshal, Vaishali Mhade", "Kalank", 2019, "Folk", ["folk", "devotional", "calm"]),
-    ("Albela Sajan", "Shreya Ghoshal, Kunal Ganjawala", "Bajirao Mastani", 2015, "Folk", ["folk", "happy", "devotional"]),
+    ("Ghar More Pardesiya", "Shreya Ghoshal, Vaishali Mhade", "Kalank", 2019, "Folk", ["folk", "calm", "nostalgic"]),
+    ("Albela Sajan", "Shreya Ghoshal, Kunal Ganjawala", "Bajirao Mastani", 2015, "Folk", ["folk", "happy", "romantic"]),
 
     # ---------------- Indie Hindi ----------------
     ("Choo Lo", "The Local Train", "Aalas Ka Pedh", 2015, "Indie", ["indie", "romantic", "calm"]),

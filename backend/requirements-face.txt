@@ -1,0 +1,10 @@
+# --- camera mood input (optional) -----------------------------------------
+# Needed only for the "Mood camera" page. The feature reports itself as
+# unavailable and switches off if these are missing - it never falls back to
+# a hand-written smile heuristic pretending to be a model.
+#
+#     pip install -r backend/requirements-face.txt
+#     python scripts/download_face_model.py
+#
+opencv-python==4.10.0.84
+onnxruntime==1.20.1

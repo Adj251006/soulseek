@@ -114,6 +114,34 @@ class RecommendRequest(BaseModel):
     saveToHistory: bool = True
 
 
+class FaceMoodRequest(BaseModel):
+    """Frames are data: URLs captured by the browser, never stored server-side."""
+    frames: list[str] = Field(default_factory=list, max_length=30)
+
+
+class FaceMoodResponse(BaseModel):
+    available: bool
+    backend: str
+    model: str | None = None
+    detail: str | None = None
+    framesSent: int = 0
+    framesWithFace: int = 0
+    expressions: dict[str, float] = Field(default_factory=dict)
+    expressiveMass: float = 0.0
+    noClearExpression: bool = False
+    mood: MoodResult | None = None
+    notDetectable: list[str] = Field(default_factory=list)
+
+
+class FaceRecommendRequest(BaseModel):
+    expressions: dict[str, float] = Field(default_factory=dict)
+    extraText: str = Field(default="", max_length=300)
+    language: str = Field(default="hi", pattern="^(hi|mr|all)$")
+    limit: int = Field(default=12, ge=1, le=50)
+    maxPerArtist: int = Field(default=2, ge=1, le=10)
+    saveToHistory: bool = True
+
+
 class PipelineInfo(BaseModel):
     embeddingBackend: str
     embeddingIsRealModel: bool

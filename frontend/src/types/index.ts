@@ -120,6 +120,20 @@ export interface RecommendResponse {
   looksLikeTitle: boolean
 }
 
+export interface FaceMoodResponse {
+  available: boolean
+  backend: string
+  model: string | null
+  detail: string | null
+  framesSent: number
+  framesWithFace: number
+  expressions: Record<string, number>
+  expressiveMass: number
+  noClearExpression: boolean
+  mood: MoodResult | null
+  notDetectable: string[]
+}
+
 export type LanguageCode = 'hi' | 'mr' | 'all'
 
 export interface SearchResponse {

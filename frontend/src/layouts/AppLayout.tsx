@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import clsx from 'clsx'
 import {
-  Clock, Compass, Heart, Home, ListMusic, Menu, Search, Sparkles, X,
+  Camera, Clock, Compass, Heart, Home, ListMusic, Menu, Search, Sparkles, X,
 } from 'lucide-react'
 import { PlayerBar } from '@/components/PlayerBar'
 import { LanguageSwitch } from '@/components/LanguageSwitch'
@@ -15,6 +15,7 @@ const NAV = [
   { to: '/', label: 'Home', icon: Home, end: true },
   { to: '/explore', label: 'Explore', icon: Compass },
   { to: '/search', label: 'Search', icon: Search },
+  { to: '/camera', label: 'Mood camera', icon: Camera },
   { to: '/playlists', label: 'Playlists', icon: ListMusic },
   { to: '/favorites', label: 'Favourites', icon: Heart },
   { to: '/history', label: 'Mood history', icon: Clock },

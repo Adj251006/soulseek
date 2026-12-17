@@ -57,6 +57,27 @@ _WEIGHT_KEY = {
 # Importance the audio-match term gives each perceptual dimension.
 _AUDIO_DIM_WEIGHTS = np.array([0.28, 0.24, 0.16, 0.10, 0.10, 0.12], dtype=np.float32)
 
+# Some genres name a *subject*, not a mood. A bhajan is not merely "a calm,
+# cheerful song": nobody looking for music to laugh with friends to wants
+# Aigiri Nandini however cheerful its tags are, and nobody asking for bhajans
+# wants a film song that only happens to sound peaceful. Mood similarity alone
+# cannot express that, because the emotion vectors genuinely do overlap - so
+# these genres are gated on whether the query actually asked for them.
+# "Sufi" is deliberately absent: it spans both devotional qawwali and ordinary
+# love songs, so gating it would suppress the wrong half either way.
+_CONTEXT_WORDS: dict[str, frozenset[str]] = {
+    "devotional": frozenset({"devotional", "bhajan", "aarti", "bhakti", "spiritual"}),
+    "patriotic": frozenset({"patriotic", "deshbhakti", "desh"}),
+    "sufi": frozenset({"sufi", "qawwali"}),
+}
+# How hard a context genre is pushed down when the query did not ask for it.
+_CONTEXT_PENALTY = {"devotional": 0.25, "patriotic": 0.60, "sufi": 0.55}
+# Below this the query is not asking for devotional music at all.
+_DEVOTIONAL_WANTED = 0.25
+# Above this the query is asking for little else, so secular songs step back.
+_DEVOTIONAL_DOMINANT = 0.45
+_MOTIVATION_WANTED = 0.35
+
 
 @dataclass
 class ScoredSong:
@@ -164,6 +185,68 @@ class RecommendationEngine:
         mv = mv / n if n else mv
         return np.clip(store.catalogue_emotions @ mv, 0, 1).astype(np.float32)
 
+    # -- context gating ----------------------------------------------------
+
+    def _context_masks(self, store: FeatureStore) -> dict[str, np.ndarray]:
+        """Which songs belong to a subject genre. Computed once per store."""
+        cached = getattr(store, "_context_masks", None)
+        if cached is not None:
+            return cached
+        bags = []
+        for song in store.songs:
+            bag = {(song.get("genre") or "").strip().lower()}
+            bag.update((t or "").strip().lower() for t in (song.get("tags") or []))
+            bags.append(bag)
+        masks = {
+            name: np.array([bool(bag & words) for bag in bags], dtype=bool)
+            for name, words in _CONTEXT_WORDS.items()
+        }
+        try:
+            store._context_masks = masks  # type: ignore[attr-defined]
+        except Exception:  # pragma: no cover - frozen store
+            pass
+        return masks
+
+    def _apply_context_gate(
+        self,
+        final: np.ndarray,
+        mood: MoodProfile,
+        store: FeatureStore,
+        topic_ok: np.ndarray,
+    ) -> tuple[np.ndarray, list[str]]:
+        """Keep subject genres out of unrelated moods, and vice versa."""
+        masks = self._context_masks(store)
+        notes: list[str] = []
+        want_dev = float(mood.emotions.get("devotional", 0.0))
+        want_mot = float(mood.emotions.get("motivation", 0.0))
+
+        dev = masks["devotional"]
+        if dev.any() and want_dev < _DEVOTIONAL_WANTED:
+            final = np.where(dev & ~topic_ok, final * _CONTEXT_PENALTY["devotional"], final)
+            notes.append("devotional songs down-weighted: the query did not ask for them")
+
+        pat = masks["patriotic"]
+        if pat.any() and want_mot < _MOTIVATION_WANTED:
+            final = np.where(pat & ~topic_ok, final * _CONTEXT_PENALTY["patriotic"], final)
+            notes.append("patriotic songs down-weighted: no matching subject in the query")
+
+        if want_dev >= _DEVOTIONAL_DOMINANT:
+            keep = dev | topic_ok
+            final = np.where(keep, final, final * 0.45)
+            notes.append("secular songs down-weighted: the query is devotional")
+
+            # Devotional music is not one tradition. A qawwali is devotional,
+            # but it is not a bhajan - so when the query names a tradition
+            # ("bhajan", "aarti", "chalisa") and a song belongs to a different
+            # one, it steps back. Ask for sufi or qawwali and the subject
+            # match flips this round the other way.
+            sufi = masks["sufi"]
+            if sufi.any():
+                final = np.where(sufi & ~topic_ok, final * _CONTEXT_PENALTY["sufi"], final)
+                notes.append("sufi/qawwali down-weighted: a different devotional tradition")
+
+        return final.astype(np.float32), notes
+
     # -- fusion ------------------------------------------------------------
 
     def score_all(
@@ -253,6 +336,13 @@ class RecommendationEngine:
                 # rank first without ever reporting an impossible score
                 final = np.clip(final + boost * (1.0 - final), 0.0, 1.0)
                 topic_used = True
+
+        topic_ok = (
+            (topic > 0) if (topic is not None and topic.size == store.size)
+            else np.zeros(store.size, bool)
+        )
+        final, context_notes = self._apply_context_gate(final, mood, store, topic_ok)
+        meta["contextNotes"] = context_notes
 
         order = np.argsort(-final)
         excluded = set(exclude_ids)

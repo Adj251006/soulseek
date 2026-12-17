@@ -1,7 +1,7 @@
 import type {
   ExploreSection, LanguageCode, LyricsResponse, MoodHistoryEntry, MoodResult,
   Playlist, PlaylistSummary, RecommendResponse, SearchResponse, Song,
-  SongFeatures, SystemInfo, Weights, WaveformResponse,
+  SongFeatures, SystemInfo, Weights, WaveformResponse, FaceMoodResponse,
 } from '@/types'
 
 const BASE = '/api'
@@ -69,6 +69,18 @@ export const api = {
     maxPerArtist?: number; excludeIds?: string[]; saveToHistory?: boolean
     language?: LanguageCode
   }) => request<RecommendResponse>('/recommend', { method: 'POST', body: JSON.stringify(body) }),
+
+  /** Camera mood input. Frames are data: URLs; the server keeps none of them. */
+  readFace: (frames: string[]) =>
+    request<FaceMoodResponse>('/mood/face', {
+      method: 'POST', body: JSON.stringify({ frames }),
+    }),
+  recommendFromFace: (body: {
+    expressions: Record<string, number>; extraText?: string
+    language?: LanguageCode; limit?: number; maxPerArtist?: number
+  }) => request<RecommendResponse>('/recommend/face', {
+    method: 'POST', body: JSON.stringify(body),
+  }),
 
   search: (q: string, mode: 'auto' | 'text' | 'mood' = 'auto', limit = 30,
            language: LanguageCode = 'hi') =>
